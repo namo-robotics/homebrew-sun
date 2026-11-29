@@ -4,7 +4,7 @@ class SunVideoEditor < Formula
   homepage "https://github.com/namo-robotics/sun_video_editor"
   url "https://github.com/namo-robotics/sun_video_editor/releases/download/dev/sun-video-editor-arm64-apple-darwin.tar.gz"
   version "0.1.0.dev.82"
-  sha256 "2063fdbc785eb603f6fbfd968ac840866e942dab3c0a2897885777cbcd1923cf"
+  sha256 "ba4d1f694b3e0d45a69f1c7f60222fd6381745ebbb70d27048dbb3d0a1ecd82e"
   license "MIT"
 
   depends_on macos: :tahoe
