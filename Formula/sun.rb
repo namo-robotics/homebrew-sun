@@ -7,8 +7,8 @@ class Sun < Formula
   desc "Compiled language with Rust-style memory safety and an LLVM backend"
   homepage "https://namo-robotics.github.io/sun/"
   url "https://github.com/namo-robotics/sun/releases/download/dev/sun-0.dev-arm64-apple-darwin.tar.gz"
-  version "0.dev.20261217171806"
-  sha256 "40f73ebb2618888841e87c98251eda50136d130d6eddee1dd12613244f005d95"
+  version "0.dev.20261217205143"
+  sha256 "9ca502aa4b74f1454d4f0d842723028a3dc2b62c15daedb725a9e1ae217d3670"
   license "MIT"
 
   # The compiler is a prebuilt Apple Silicon binary. Its non-system
